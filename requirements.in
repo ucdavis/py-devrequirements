@@ -15,3 +15,5 @@ pypandoc
 pyyaml
 reorder-python-imports
 restview
+types-paramiko
+types-setuptools
